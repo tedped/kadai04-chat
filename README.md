@@ -6,6 +6,8 @@
 
 - テキストを書き込むと、生成 AI が友人として会話してくれます。<br>その会話にどう答えれば良いかを 2 通り、生成 AI が教えてくれます。<br>何を話せば良いかわからなくても大丈夫です。
 
+![alt text](img/Screenshot.png)
+
 ## ③ アプリのデプロイ URL
 
 - https://tedped.github.io/kadai04-chat/
